@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="src/output.css">
+</head>
+
+<body class="flex justify-center items-center min-h-screen bg-gray-100 p-4">
+
+    <div class="w-full max-w-md">
+
+        <h1 class="text-center text-4xl font-normal text-gray-500 mb-10">Task App</h1>
+
+        <div class="bg-white rounded-2xl shadow-2xl p-6">
+
+            <div class="flex gap-3 mb-6 border border-gray-300 rounded-lg p-2 shadow-sm focus:outline-none">
+                <input id="input" type="text" class="w-[65%] p-3 border-none transition"
+                    placeholder="Add your task here...">
+                <button onclick="add()"
+                    class="w-[35%] px-5 bg-[linear-gradient(97.42deg,#128DFF_-4.95%,#1444EF_109.04%)] text-white font-semibold rounded-lg hover:bg-blue-700 transition">
+                    Add Task
+                </button>
+            </div>
+
+            <p class="text-sm font-semibold text-gray-400 mb-3">Today's tasks</p>
+
+            <ul id="list" class="space-y-3"></ul>
+
+        </div>
+    </div>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
